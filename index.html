@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Po Yee's Eggrolls — sample site for prepackaged packs and fresh made-to-order eggrolls. Menu, prices, hours, and contact info are placeholders.">
+  <title>Po Yee's Eggrolls — Sample Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- SAMPLE SITE: All prices, phone, email, address, hours, and the About story are placeholders. Replace before any public use. -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="36" height="36">
+            <ellipse cx="24" cy="40" rx="14" ry="3" fill="rgba(44,26,14,0.18)"/>
+            <g transform="rotate(-28 24 24)">
+              <rect x="6" y="18" width="36" height="14" rx="7" fill="#E8B45A"/>
+              <rect x="8" y="20" width="32" height="10" rx="5" fill="#F3C97A"/>
+              <path d="M14 21.5 Q18 26 22 21.5 Q26 26 30 21.5 Q34 26 38 21.5" fill="none" stroke="#C4842A" stroke-width="1.2"/>
+              <ellipse cx="10" cy="25" rx="5" ry="6.5" fill="#D9A24A"/>
+              <path d="M8 24 Q10 22 12 25 Q10 27 8 24" fill="#6B8F4E"/>
+            </g>
+          </svg>
+        </span>
+        <span class="brand-text">Po Yee's <em>Eggrolls</em></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#packs">Packs</a>
+        <a href="#fresh">Fresh</a>
+        <a href="#about">About</a>
+        <a href="#visit">Visit</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button type="button" class="cart-toggle" data-open-cart aria-controls="cart-panel" aria-expanded="false">
+        Cart <span class="cart-count" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Sample menu · placeholder shop</p>
+          <h1>Golden, crispy eggrolls — packed to take home, or made fresh when you order.</h1>
+          <p class="lede">Po Yee's Eggrolls is a sample storefront for prepackaged packs (frozen or ready-to-heat) and made-to-order eggrolls. Build an order below, then send it by text or email. Nothing here is a real shop, price, or address yet.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#packs">Browse packs</a>
+            <a class="btn btn-ghost" href="#fresh">Order fresh</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg class="eggroll-stack" viewBox="0 0 320 280" role="img">
+            <defs>
+              <linearGradient id="rollGold" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#FFE7B0"/>
+                <stop offset="45%" stop-color="#E8B45A"/>
+                <stop offset="100%" stop-color="#C4842A"/>
+              </linearGradient>
+              <linearGradient id="rollShine" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#fff" stop-opacity="0"/>
+                <stop offset="35%" stop-color="#fff" stop-opacity=".35"/>
+                <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <ellipse cx="160" cy="250" rx="110" ry="16" fill="rgba(44,26,14,0.16)"/>
+            <g transform="translate(40,150) rotate(-12)">
+              <rect x="0" y="0" width="220" height="56" rx="28" fill="url(#rollGold)"/>
+              <rect x="8" y="8" width="204" height="16" rx="8" fill="url(#rollShine)"/>
+              <path d="M40 10 C70 30 100 10 130 28 C160 10 190 30 210 12" fill="none" stroke="#A86A22" stroke-width="2" opacity=".7"/>
+              <ellipse cx="18" cy="28" rx="16" ry="24" fill="#D9A24A"/>
+              <circle cx="14" cy="24" r="4" fill="#6B8F4E"/>
+              <circle cx="22" cy="32" r="3.5" fill="#C44B1A"/>
+            </g>
+            <g transform="translate(55,95) rotate(8)">
+              <rect x="0" y="0" width="210" height="52" rx="26" fill="url(#rollGold)"/>
+              <rect x="8" y="7" width="194" height="14" rx="7" fill="url(#rollShine)"/>
+              <path d="M36 9 C66 28 96 8 126 26 C156 8 186 28 204 11" fill="none" stroke="#A86A22" stroke-width="2" opacity=".7"/>
+              <ellipse cx="16" cy="26" rx="15" ry="22" fill="#D9A24A"/>
+              <circle cx="13" cy="22" r="3.5" fill="#C44B1A"/>
+              <circle cx="20" cy="30" r="3" fill="#6B8F4E"/>
+            </g>
+            <g transform="translate(70,42) rotate(-6)">
+              <rect x="0" y="0" width="200" height="50" rx="25" fill="url(#rollGold)"/>
+              <rect x="8" y="6" width="184" height="14" rx="7" fill="url(#rollShine)"/>
+              <path d="M34 8 C62 26 92 7 120 24 C148 7 176 26 194 10" fill="none" stroke="#A86A22" stroke-width="2" opacity=".7"/>
+              <ellipse cx="16" cy="25" rx="14" ry="21" fill="#D9A24A"/>
+              <circle cx="12" cy="22" r="3.5" fill="#6B8F4E"/>
+              <circle cx="20" cy="28" r="3" fill="#E8B45A"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <p class="sample-banner wrap" role="note">
+      <strong>Sample menu.</strong> Prices, fillings, pack sizes, hours, address, phone, email, and the shop story below are examples only. Please replace them with the real details before sharing this site.
+    </p>
+
+    <section class="menu-section" id="packs">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Take home</p>
+          <h2>Prepackaged Packs</h2>
+          <p>Frozen or ready-to-heat packs you can reheat at home. Fillings and prices are examples.</p>
+        </header>
+        <div class="card-grid" data-menu="packs"></div>
+      </div>
+    </section>
+
+    <section class="menu-section alt" id="fresh">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Made when you order</p>
+          <h2>Fresh to Order</h2>
+          <p>Eggrolls fried to order and packed for pickup while they're still crisp. Quantities and prices are examples.</p>
+        </header>
+        <div class="card-grid" data-menu="fresh"></div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about-inner">
+        <div>
+          <p class="eyebrow">About the shop</p>
+          <h2>Po Yee's story</h2>
+          <!-- PLACEHOLDER STORY — replace with the real story after the owner reviews it. -->
+          <p class="placeholder-flag">Placeholder story</p>
+          <p>This is sample text for Po Yee's Eggrolls. It is not a real biography. A short story might go here: who Po Yee is, why the eggrolls matter, and what the shop is proud to serve — family recipes, a favorite filling, or a neighborhood pickup window.</p>
+          <p>Replace this paragraph with the real story, in the owner's own words, before the site is shared publicly.</p>
+        </div>
+        <aside class="about-card">
+          <h3>What we sell <span class="muted">(sample)</span></h3>
+          <ul>
+            <li>Prepackaged packs — frozen or ready-to-heat</li>
+            <li>Fresh made-to-order eggrolls for pickup</li>
+            <li>Classic pork, chicken, veggie, and shrimp-style fillings</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Pickup</p>
+          <h2>Hours &amp; location</h2>
+          <p>All of the details in this section are placeholders.</p>
+        </header>
+        <div class="visit-grid">
+          <article class="info-card">
+            <h3>Hours <span class="placeholder-flag">example</span></h3>
+            <!-- PLACEHOLDER HOURS -->
+            <ul class="hours">
+              <li><span>Tue–Thu</span> <span>11:00 AM – 7:00 PM</span></li>
+              <li><span>Fri–Sat</span> <span>11:00 AM – 8:00 PM</span></li>
+              <li><span>Sun</span> <span>12:00 PM – 5:00 PM</span></li>
+              <li><span>Mon</span> <span>Closed</span></li>
+            </ul>
+          </article>
+          <article class="info-card">
+            <h3>Location <span class="placeholder-flag">example</span></h3>
+            <!-- PLACEHOLDER ADDRESS -->
+            <p>123 Sample Street<br>Your City, ST 00000</p>
+            <p class="muted">Pickup at the counter. This is not a real address.</p>
+          </article>
+          <article class="info-card">
+            <h3>Contact <span class="placeholder-flag">example</span></h3>
+            <!-- PLACEHOLDER PHONE AND EMAIL -->
+            <p>
+              Phone: <a href="tel:+15550100000">(555) 010-0000</a><br>
+              Email: <a href="mailto:orders@example.com">orders@example.com</a>
+            </p>
+            <p class="muted">These are placeholder contacts, not a real shop line.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Help</p>
+          <h2>FAQ</h2>
+          <p>Reheating and storage notes are general examples — confirm times and temps for the real product.</p>
+        </header>
+        <div class="faq-list">
+          <details open>
+            <summary>How do I reheat prepackaged eggrolls?</summary>
+            <p><!-- PLACEHOLDER REHEAT GUIDANCE -->Example only: oven or air fryer at about 375°F (190°C) for 10–15 minutes from frozen, or 6–8 minutes if thawed, until the wrapper is crisp and the filling is hot in the center. Times vary by oven and pack size. Avoid the microwave if you want a crisp shell. Replace this with the shop's real instructions.</p>
+          </details>
+          <details>
+            <summary>How should I store them?</summary>
+            <p><!-- PLACEHOLDER STORAGE GUIDANCE -->Example only: keep frozen packs in the freezer until you are ready to heat them. After thawing, refrigerate and use within 1–2 days. Fresh eggrolls are best the day you pick them up; refrigerate leftovers in a covered container and re-crisp in the oven. Confirm real shelf life with the shop.</p>
+          </details>
+          <details>
+            <summary>Can I mix fillings in one pack?</summary>
+            <p>On this sample menu, the Mixed Sampler pack is an example of a mixed box. Add a note in your order summary if you want a custom mix, and the shop can confirm whether that's offered.</p>
+          </details>
+          <details>
+            <summary>How do I place an order?</summary>
+            <p>Add items to your cart on this page, then use <strong>Text this order</strong> or <strong>Email this order</strong>. Those buttons open your phone's messages or mail app with a ready-to-send summary. There is no online payment on this site.</p>
+          </details>
+          <details>
+            <summary>Allergens?</summary>
+            <p><!-- PLACEHOLDER ALLERGEN NOTE -->Example only: eggroll wrappers and fillings may include wheat, egg, soy, sesame, shellfish (shrimp-style), and other ingredients. This site does not list a real allergen sheet. Ask the shop before ordering if you have a food allergy.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><strong>Po Yee's Eggrolls</strong> · sample storefront · no ads</p>
+      <p class="muted">Menu, prices, hours, address, and contact info are placeholders. Not a live shop.</p>
+    </div>
+  </footer>
+
+  <div class="cart-backdrop" data-close-cart hidden></div>
+  <aside class="cart-panel" id="cart-panel" aria-labelledby="cart-title" hidden>
+    <div class="cart-head">
+      <h2 id="cart-title">Your order</h2>
+      <button type="button" class="icon-btn" data-close-cart aria-label="Close cart">×</button>
+    </div>
+    <p class="cart-note">Sample prices. Review the summary, then send it by text or email. No payment is taken on this site.</p>
+    <ul class="cart-lines" data-cart-lines></ul>
+    <p class="cart-empty" data-cart-empty>Your cart is empty. Add a pack or a fresh order from the menu.</p>
+    <div class="cart-total" data-cart-total-wrap hidden>
+      <span>Estimated total</span>
+      <strong data-cart-total>$0.00</strong>
+    </div>
+    <p class="muted tiny">Plus tax, if any — confirm with the shop. Total uses sample prices.</p>
+    <div class="cart-actions">
+      <a class="btn btn-primary" data-sms href="#" aria-disabled="true">Text this order</a>
+      <a class="btn btn-ghost" data-mail href="#" aria-disabled="true">Email this order</a>
+    </div>
+  </aside>
+
+  <button type="button" class="cart-fab" data-open-cart aria-controls="cart-panel">
+    View order <span class="cart-count" data-cart-count>0</span>
+  </button>
+
+  <script src="app.js"></script>
+</body>
+</html>
