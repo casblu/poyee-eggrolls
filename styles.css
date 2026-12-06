@@ -421,3 +421,5 @@ details p { margin: 0.7rem 0 0.2rem; color: var(--muted); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.tallow-badge{display:inline-block;margin:.25rem 0 1rem;padding:.4rem .85rem;border-radius:999px;background:#7a2e12;color:#fff6e6;font-weight:700;font-size:.95rem;letter-spacing:.02em}
