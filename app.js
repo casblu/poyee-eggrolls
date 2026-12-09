@@ -12,16 +12,16 @@
   const MENU = {
     packs: [
       {
-        id: "pack-pork-6",
-        name: "Classic Pork 6-Pack",
-        desc: "Six ready-to-heat pork eggrolls. Example filling and pack size.",
+        id: "pack-beef-6",
+        name: "Classic Beef 6-Pack",
+        desc: "Six ready-to-heat beef eggrolls. Example filling and pack size.",
         size: "6 pieces · frozen or ready-to-heat",
         price: 12.00,
       },
       {
-        id: "pack-pork-12",
-        name: "Classic Pork 12-Pack",
-        desc: "A dozen pork eggrolls for the freezer. Example item.",
+        id: "pack-beef-12",
+        name: "Classic Beef 12-Pack",
+        desc: "A dozen beef eggrolls for the freezer. Example item.",
         size: "12 pieces · frozen or ready-to-heat",
         price: 22.00,
       },
@@ -49,22 +49,22 @@
       {
         id: "pack-party-24",
         name: "Party Tray",
-        desc: "A mixed tray for gatherings. Example assortment: pork, chicken, and veggie.",
+        desc: "A mixed tray for gatherings. Example assortment: beef, chicken, and veggie.",
         size: "24 pieces · mixed · frozen or ready-to-heat",
         price: 42.00,
       },
       {
         id: "pack-sampler",
         name: "Mixed Sampler",
-        desc: "A little of each example filling: pork, chicken, veggie, and shrimp-style.",
+        desc: "A little of each example filling: beef, chicken, veggie, and shrimp-style.",
         size: "12 pieces · mixed",
         price: 24.00,
       },
     ],
     fresh: [
       {
-        id: "fresh-pork",
-        name: "Fresh Pork Eggrolls",
+        id: "fresh-beef",
+        name: "Fresh Beef Eggrolls",
         desc: "Made when you order, packed for pickup while crisp. Example item.",
         size: "Sold by the half-dozen",
         price: 10.00,
