@@ -426,3 +426,13 @@ details li { margin: 0.2rem 0; }
 }
 
 .tallow-badge{display:inline-block;margin:.25rem 0 1rem;padding:.4rem .85rem;border-radius:999px;background:#7a2e12;color:#fff6e6;font-weight:700;font-size:.95rem;letter-spacing:.02em}
+
+.reading { padding: 2.5rem 0; background: linear-gradient(180deg, rgba(232, 180, 90, 0.12), transparent 70%); }
+.reading-group { margin: 1.6rem 0 0.8rem; }
+.reading-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.8rem; }
+.reading-item { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 0.95rem 1.1rem; box-shadow: var(--shadow); }
+.reading-name { margin: 0 0 0.2rem; font-weight: 700; color: var(--soy); }
+.reading-cred { display: block; font-weight: 600; font-size: 0.85rem; color: var(--gold-deep); }
+.reading-desc { margin: 0 0 0.35rem; color: var(--muted); font-size: 0.95rem; }
+.reading-item a { font-weight: 700; }
+@media (min-width: 700px) { .reading-list { grid-template-columns: repeat(2, 1fr); } }
