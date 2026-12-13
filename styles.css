@@ -317,6 +317,9 @@ summary {
   color: var(--soy);
 }
 details p { margin: 0.7rem 0 0.2rem; color: var(--muted); }
+details .faq-label { font-weight: 700; color: var(--soy); margin: 0.7rem 0 0.1rem; }
+details ul { margin: 0.3rem 0 0.4rem; padding-left: 1.25rem; color: var(--muted); }
+details li { margin: 0.2rem 0; }
 
 .site-footer {
   border-top: 1px solid var(--line);
