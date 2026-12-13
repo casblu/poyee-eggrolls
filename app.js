@@ -35,16 +35,9 @@
       {
         id: "pack-veggie-6",
         name: "Veggie 6-Pack",
-        desc: "Cabbage, carrot, and mushroom-style filling. Example item.",
+        desc: "Cabbage and carrots filling. Example item.",
         size: "6 pieces · frozen or ready-to-heat",
         price: 11.00,
-      },
-      {
-        id: "pack-shrimp-6",
-        name: "Shrimp-Style 6-Pack",
-        desc: "Shrimp-style filling. Example item — confirm shellfish if this becomes real.",
-        size: "6 pieces · frozen or ready-to-heat",
-        price: 15.00,
       },
       {
         id: "pack-party-24",
@@ -56,7 +49,7 @@
       {
         id: "pack-sampler",
         name: "Mixed Sampler",
-        desc: "A little of each example filling: beef, chicken, veggie, and shrimp-style.",
+        desc: "A little of each example filling: beef, chicken, and veggie.",
         size: "12 pieces · mixed",
         price: 24.00,
       },
@@ -81,17 +74,9 @@
       {
         id: "fresh-veggie",
         name: "Fresh Veggie Eggrolls",
-        desc: "Vegetable filling, fried to order. Example item.",
+        desc: "Cabbage and carrots filling, fried to order. Example item.",
         size: "Sold by the half-dozen",
         price: 9.00,
-        unit: "half-dozen",
-      },
-      {
-        id: "fresh-shrimp",
-        name: "Fresh Shrimp-Style Eggrolls",
-        desc: "Shrimp-style filling, fried to order. Example item.",
-        size: "Sold by the half-dozen",
-        price: 13.00,
         unit: "half-dozen",
       },
       {
