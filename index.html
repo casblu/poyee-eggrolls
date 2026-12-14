@@ -37,7 +37,9 @@
         <a href="#about">About</a>
         <a href="#visit">Visit</a>
         <a href="#faq">FAQ</a>
+        <a href="#track">Track</a>
       </nav>
+      <a class="track-link-mobile" href="#track">Track</a>
       <button type="button" class="cart-toggle" data-open-cart aria-controls="cart-panel" aria-expanded="false">
         Cart <span class="cart-count" data-cart-count>0</span>
       </button>
@@ -310,6 +312,25 @@
         </ul>
       </div>
     </section>
+
+    <section class="track" id="track">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Order status</p>
+          <h2>Track your order</h2>
+          <p>Enter the order number from your cart (it looks like PY-XXXX) to see where your order is. Try <button type="button" class="demo-link" data-demo="DEMO-1">DEMO-1</button> (delivery) or <button type="button" class="demo-link" data-demo="DEMO-2">DEMO-2</button> (pickup).</p>
+        </header>
+        <form class="track-form" data-track-form novalidate>
+          <label for="track-input">Order number</label>
+          <div class="track-row">
+            <input id="track-input" name="order" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="PY-XXXX" maxlength="20" data-track-input>
+            <button type="submit" class="btn btn-primary">Track</button>
+          </div>
+        </form>
+        <div class="track-result" data-track-result aria-live="polite" hidden></div>
+        <p class="muted tiny track-privacy">Order statuses show only the order number and progress. We never show names, phone numbers, or addresses here.</p>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -328,6 +349,16 @@
     <p class="cart-note">Sample prices. Review the summary, then send it by text or email. No payment is taken on this site.</p>
     <ul class="cart-lines" data-cart-lines></ul>
     <p class="cart-empty" data-cart-empty>Your cart is empty. Add a pack or a fresh order from the menu.</p>
+    <div class="order-number" data-order-number-wrap hidden>
+      <span class="order-number-label">Your order number</span>
+      <strong data-order-number></strong>
+      <span class="order-number-help">Save this number to track your order in <a href="#track" data-track-link>Track your order</a>.</span>
+      <fieldset class="order-type">
+        <legend>How will you get it?</legend>
+        <label><input type="radio" name="order-type" value="pickup" checked> Pickup</label>
+        <label><input type="radio" name="order-type" value="delivery"> Delivery</label>
+      </fieldset>
+    </div>
     <div class="cart-total" data-cart-total-wrap hidden>
       <span>Estimated total</span>
       <strong data-cart-total>$0.00</strong>

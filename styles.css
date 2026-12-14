@@ -436,3 +436,49 @@ details li { margin: 0.2rem 0; }
 .reading-desc { margin: 0 0 0.35rem; color: var(--muted); font-size: 0.95rem; }
 .reading-item a { font-weight: 700; }
 @media (min-width: 700px) { .reading-list { grid-template-columns: repeat(2, 1fr); } }
+
+/* Order number in cart */
+.track-link-mobile { color: var(--ink); text-decoration: none; font-weight: 700; font-size: 0.95rem; }
+.order-number { background: #FFF1D4; border: 1px dashed var(--gold-deep); border-radius: 14px; padding: 0.8rem 1rem; margin: 0.6rem 0; display: grid; gap: 0.2rem; }
+.order-number-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-deep); }
+.order-number strong { font-family: var(--font-display); font-size: 1.6rem; letter-spacing: 0.06em; color: var(--soy); }
+.order-number-help { font-size: 0.9rem; color: var(--muted); }
+.order-type { border: 0; padding: 0; margin: 0.5rem 0 0; display: flex; gap: 1rem; flex-wrap: wrap; }
+.order-type legend { font-size: 0.9rem; font-weight: 700; color: var(--soy); padding: 0; margin-bottom: 0.25rem; }
+.order-type label { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.95rem; }
+
+/* Track your order */
+.track { padding: 2.5rem 0; }
+.demo-link { background: none; border: 0; padding: 0; font: inherit; color: var(--chili); font-weight: 700; text-decoration: underline; cursor: pointer; }
+.track-form { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.1rem 1.2rem; box-shadow: var(--shadow); max-width: 560px; }
+.track-form label { display: block; font-weight: 700; color: var(--soy); margin-bottom: 0.4rem; }
+.track-row { display: flex; gap: 0.6rem; }
+.track-row input { flex: 1; min-width: 0; font: inherit; font-size: 1.1rem; letter-spacing: 0.05em; text-transform: uppercase; padding: 0.6rem 0.8rem; border: 2px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--soy); }
+.track-row input:focus { outline: none; border-color: var(--gold-deep); }
+.track-result { margin-top: 1.2rem; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem; box-shadow: var(--shadow); max-width: 760px; }
+.track-result.not-found { background: #FFF1D4; border-style: dashed; border-color: var(--gold-deep); }
+.track-result p { margin: 0.35rem 0; }
+.track-head { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+.track-order-id { font-size: 1.05rem; }
+.track-order-id strong { font-family: var(--font-display); font-size: 1.35rem; letter-spacing: 0.05em; }
+.track-type { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold-deep); background: #FFF1D4; border-radius: 999px; padding: 0.15rem 0.6rem; }
+.steps { list-style: none; margin: 1.1rem 0 0.6rem; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.25rem; }
+.step { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.4rem; font-size: 0.8rem; color: var(--muted); }
+.step::before { content: ""; position: absolute; top: 1rem; left: -50%; width: 100%; height: 4px; background: var(--line); z-index: 0; }
+.step:first-child::before { display: none; }
+.step.done::before, .step.current::before { background: var(--gold-deep); }
+.step-dot { position: relative; z-index: 1; width: 2rem; height: 2rem; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; background: var(--paper); border: 2px solid var(--line); color: var(--muted); }
+.step.done .step-dot { background: var(--gold); border-color: var(--gold-deep); color: var(--soy); }
+.step.current .step-dot { background: var(--chili); border-color: var(--chili); color: #fff; box-shadow: 0 0 0 5px rgba(196, 75, 26, 0.18); }
+.step.current .step-label { color: var(--chili); font-weight: 700; }
+.step.done .step-label { color: var(--soy); }
+.track-refresh { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; margin-top: 0.9rem; }
+.track-refresh .btn { padding: 0.45rem 1rem; font-size: 0.95rem; }
+.track-privacy { margin-top: 1rem; }
+
+@media (min-width: 700px) { .track-link-mobile { display: none; } }
+@media (max-width: 420px) {
+  .step { font-size: 0.72rem; }
+  .step-dot { width: 1.7rem; height: 1.7rem; }
+  .step::before { top: 0.85rem; }
+}

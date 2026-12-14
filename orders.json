@@ -1,0 +1,23 @@
+{
+  "_comment": "Public order status list for the Track your order section. HOW TO UPDATE: edit this file on GitHub (pencil icon), change the order's \"status\" and \"updated\", optionally set \"eta\" and \"note\", then commit. The site reads it within about a minute (it refreshes every 60 seconds). Status values: received, preparing, frying, out_for_delivery (delivery only), ready_for_pickup (pickup only), delivered (delivery only), picked_up (pickup only). Type: delivery or pickup. Times are ISO 8601 with a UTC offset, e.g. 2026-12-14T12:30:00-05:00 (Eastern). Do NOT put customer names, phone numbers, addresses, or any personal details here: this file is public.",
+  "orders": [
+    {
+      "order": "DEMO-1",
+      "demo": true,
+      "type": "delivery",
+      "status": "out_for_delivery",
+      "updated": "2026-12-14T12:10:00-05:00",
+      "eta": "About 20 minutes",
+      "note": "Demo order for delivery. Your driver is on the way."
+    },
+    {
+      "order": "DEMO-2",
+      "demo": true,
+      "type": "pickup",
+      "status": "frying",
+      "updated": "2026-12-14T12:05:00-05:00",
+      "eta": "About 10 minutes",
+      "note": "Demo order for pickup."
+    }
+  ]
+}
